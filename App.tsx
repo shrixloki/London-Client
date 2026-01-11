@@ -6,7 +6,7 @@ import { PROJECTS } from './constants';
 
 const App: React.FC = () => {
     return (
-        <div className="min-h-screen bg-white text-neutral-900 font-sans selection:bg-neutral-100 selection:text-neutral-900 relative">
+        <div className="min-h-screen bg-white text-neutral-900 font-sans selection:bg-neutral-100 selection:text-neutral-900">
             <Hero />
 
             <main id="showcase" className="px-6 md:px-12 lg:px-24 py-12 md:py-24">
